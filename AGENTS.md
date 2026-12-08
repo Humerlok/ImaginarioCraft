@@ -17,7 +17,7 @@ cargo run                    # run the current application bootstrap
 
 ## Rust Style
 
-Use the pinned Rust 1.100.0 toolchain and Rust 2024 edition. Format with rustfmt; use `snake_case` for modules and functions and `PascalCase` for types and traits. Keep product code in Rust. Do not add JavaScript, TypeScript, or webview-based application layers.
+Use the pinned Rust 1.100.0 toolchain and Rust 2024 edition. Format with rustfmt (160-column maximum); use `snake_case` for modules and functions and `PascalCase` for types and traits. Workspace lints forbid unsafe code and production panic helpers. Keep product code in Rust. Do not add JavaScript, TypeScript, or webview-based application layers.
 
 ## Integration and Compatibility
 

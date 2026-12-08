@@ -10,3 +10,26 @@ name = "imaginario-craft"
 path = "src/main.rs"
 
 [dependencies]
+
+[workspace]
+resolver = "3"
+members = ["."]
+default-members = ["."]
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+cognitive_complexity = "deny"
+too_many_arguments = "deny"
+wildcard_imports = "deny"
+dbg_macro = "warn"
+todo = "deny"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+
+[lints]
+workspace = true
