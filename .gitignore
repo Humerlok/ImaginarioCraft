@@ -1,0 +1,12 @@
+/target/
+**/target/
+.env
+.env.*
+!.env.example
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.tmp
+*.bak
