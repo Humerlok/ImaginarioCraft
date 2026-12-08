@@ -42,6 +42,18 @@ Para cada capacidade candidata, registrar onde ela vive em cada projeto, o compo
 - **Vetor:** inventariar paths, formas, máscaras e ferramentas já existentes no PhotoCraft e compará-los às ferramentas e operações do VectorCraft. Compartilhar a nova base de geometria e ferramentas somente onde conceitos e comportamento coincidirem; ferramentas avançadas exclusivas do VectorCraft permanecem extensões do modo Vetor.
 - **Testes:** identificar fixtures, geradores, invariantes e utilitários reutilizáveis. Unificar a infraestrutura genérica sem misturar amostras, formatos e testes específicos de cada editor.
 
+### Revisão do inventário de prioridade alta
+
+O inventário em `docs/phase2-inventory.md` agora detalha as cinco áreas de prioridade alta: documento, engine/sessão/histórico, arquivos/importação/exportação, renderização/viewport/composição e shell Egui. A seção de renderização registra os caminhos CPU/GPU, câmera, damage, composição, efeitos, perfis e recuperação, além de separar fatos observados dos contratos comuns ainda propostos.
+
+Antes de considerar o inventário fechado:
+
+- transformar a proposta de `ViewportState`, `RenderRequest`, `RenderOutput`, `DamageRegion` e `RenderBackend` em protótipo, validando-a nos dois modos;
+- manter a numeração das lacunas coerente (`Lacuna 1` a `Lacuna 5`) ao incorporar as áreas restantes;
+- esclarecer se as versões v1–v4 do `.vectorcraft` são versões do contêiner, do documento ou duas versionagens diferentes, pois o inventário também registra `FORMAT_VERSION = 3`;
+- marcar cada classificação como `confirmada`, `proposta` ou `precisa de protótipo`, separando fatos observados de contratos comuns ainda sugeridos;
+- registrar o comando, a data e o critério usado para os números de testes declarados, para que eles possam ser reproduzidos e atualizados.
+
 ### Sequência e integração
 
 1. Produzir a matriz comparativa de capacidades e registrar decisões e lacunas antes de mover código.
@@ -53,6 +65,8 @@ Para cada capacidade candidata, registrar onde ela vive em cada projeto, o compo
 ### Validação da fase
 
 - Cada capacidade comum tem testes funcionais derivados dos comportamentos dos dois programas, além de testes de regressão para arquivos e preferências existentes.
+- As cinco áreas de prioridade alta estão detalhadas e sem ambiguidades de numeração ou versionamento.
+- Números, caminhos e classificações do inventário têm fonte ou método de verificação registrado.
 - Para cor e texto, comparar valores, conversões e saídas visuais representativas; para vetores, comparar geometria, edição, seleção e renderização.
 - O mesmo conjunto de testes de contrato roda contra os adaptadores Foto e Vetor sempre que a interface comum se aplicar.
 - Executar formatação, Clippy e testes direcionados nos workspaces de origem e no novo workspace; registrar verificações ainda não executadas.
